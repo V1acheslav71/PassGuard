@@ -1,0 +1,175 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-12T12:39:39Z",
+  "metrics": {
+    ".\\main.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 119,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "_totals": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 2,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 2,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 2461,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "pg\\__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 1,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "pg\\analysis.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 351,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "pg\\crypto.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 141,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "pg\\style.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 247,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "pg\\ui.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 996,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "pg\\vault.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 2,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 2,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 606,
+      "nosec": 0,
+      "skipped_tests": 0
+    }
+  },
+  "results": [
+    {
+      "code": "24     \"login\": 320,\n25     \"password\": 256,\n26     \"note\": 4096,\n27     \"group\": 100,\n28     \"tags\": 500,\n29 }\n30 CONFIG = {\"idle\": 5, \"clipboard\": 30, \"minimize\": True, \"age\": 365, \"online\": False}\n31 SCHEMA = \"\"\"\n32 CREATE TABLE vault(id TEXT PRIMARY KEY, version INTEGER, profile TEXT, rounds INTEGER, salt BLOB, wrapped BLOB);\n33 CREATE TABLE groups(id TEXT PRIMARY KEY, label BLOB);\n34 CREATE TABLE entries(id TEXT PRIMARY KEY, metadata BLOB, secret BLOB, gid TEXT REFERENCES groups(id));\n",
+      "col_offset": 4,
+      "end_col_offset": 14,
+      "filename": "pg\\vault.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 259,
+        "link": "https://cwe.mitre.org/data/definitions/259.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Possible hardcoded password: '256'",
+      "line_number": 25,
+      "line_range": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html",
+      "test_id": "B105",
+      "test_name": "hardcoded_password_string"
+    },
+    {
+      "code": "127         \"login_username\": \"login\",\n128         \"login_password\": \"password\",\n129         \"login_uri\": \"url\",\n130         \"notes\": \"note\",\n131         \"folder\": \"group\",\n132         \"\u043d\u0430\u0437\u0432\u0430\u043d\u0438\u0435\": \"title\",\n133         \"\u043b\u043e\u0433\u0438\u043d\": \"login\",\n134         \"\u043f\u0430\u0440\u043e\u043b\u044c\": \"password\",\n135         \"\u0433\u0440\u0443\u043f\u043f\u0430\": \"group\",\n136         \"\u0437\u0430\u043c\u0435\u0442\u043a\u0430\": \"note\",\n137         \"\u0442\u0435\u0433\u0438\": \"tags\",\n138         \"\u0430\u0434\u0440\u0435\u0441\": \"url\",\n139     }\n140     names = [aliases.get(n.strip().lower(), n.strip().lower()) for n in names]\n141     if (\n142         len(names) > 80\n143         or len(set(names)) != len(names)\n144         or not {\"title\", \"password\"} <= set(names)\n",
+      "col_offset": 8,
+      "end_col_offset": 24,
+      "filename": "pg\\vault.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 259,
+        "link": "https://cwe.mitre.org/data/definitions/259.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Possible hardcoded password: 'password'",
+      "line_number": 128,
+      "line_range": [
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html",
+      "test_id": "B105",
+      "test_name": "hardcoded_password_string"
+    }
+  ]
+}

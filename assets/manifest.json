@@ -1,0 +1,22 @@
+{
+  "bootstrap": "083ac4331d5cec3815d1ad190d6ec8c9b226ac47bf12bc7218249a713fbac07b",
+  "assets": {
+    "pgcore.dll": "8458e6bb7b1c0c1f6b524ed467787ce085980649597baee33c4b8f2f6f08dfeb",
+    "bloom.bin": "940b892fc1d7474af2e90b0456d52122f1e75b8a2eb7ef3b23db436a5e13cc82",
+    "bloom.json": "a36f712b6af4c24319a00ba5300859c176e3d47e7710afc91c385299cfd661ff",
+    "ranks.bin": "d60f121538cf82a5cd9943bbdcad4407f124e8fb05baff69c6d8deb6562c4dc2",
+    "ru.txt": "5fe4a76d59f253f946592f26835e533f6365c7a277326f0830ac4a18ea26fffd",
+    "en.txt": "3a92deab7a6066e537402c9a5873e8734d56acaba001d7b4ecaa65d524cbbce3",
+    "model.onnx": "5fa3968018d69a3dd6e6850ba51c851c7d7690fa304b0703adef3850cd4b943e",
+    "model.json": "fd7e4f799301c27025b22a989d3779f6c64a93ea3c2b1ac2b39b6c27d6150c6d"
+  },
+  "sources": {
+    "pg/__init__.py": "0228bb0fe82d86f98a88f803d748d080b19083812e9742d7b4c0753a7d37973a",
+    "pg/analysis.py": "81dd1000ecb1755f13eeff33fb321fc577aadcfc829708eae610b276d4513069",
+    "pg/crypto.py": "a82c43994dc8b45a686d7ab2858f7bb6457ae2c1fb3dca8bfa58d48f5bd1d29c",
+    "pg/style.py": "01bc0e4997c5d37df289f916a5971895ba730f80943b32beb3ff2233c1f3cef5",
+    "pg/ui.py": "a35130455ab185fe1cffa1a62bf52e76e8976580578718196089f030706a28a0",
+    "pg/vault.py": "21f7427ba8fea57d3298e5d822b0ae040dca351d6d7ebc30fe5304cf90b173b7",
+    "main.py": "002b06c888a3b805c4031af47340a6353df504c2216d0b22a613bd1ceedcfcae"
+  }
+}

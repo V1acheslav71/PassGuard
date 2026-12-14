@@ -1,0 +1,16 @@
+....................................                                     [100%]
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.16-final-0 _______________
+
+Name             Stmts   Miss  Cover
+------------------------------------
+pg\__init__.py       0      0   100%
+pg\analysis.py     180      3    98%
+pg\crypto.py       119     12    90%
+pg\style.py        155      3    98%
+pg\ui.py           574    128    78%
+pg\vault.py        479     27    94%
+------------------------------------
+TOTAL             1507    173    89%
+Coverage JSON written to file reports/coverage-1.1.json
+36 passed in 27.95s

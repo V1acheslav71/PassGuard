@@ -1,0 +1,11 @@
+# The integrity manifest hashes raw source and asset bytes.
+*.py -text whitespace=cr-at-eol
+assets/* -text whitespace=cr-at-eol
+# Keep upstream license texts as distributed.
+licenses/* -text -whitespace
+*.dll binary
+*.bin binary
+*.onnx binary
+*.png binary
+*.md text eol=lf
+*.cmd text eol=crlf
